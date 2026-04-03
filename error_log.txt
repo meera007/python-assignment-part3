@@ -1,0 +1,2 @@
+[2026-04-03 17:00:39] ERROR in fetch_products: ConnectionError — HTTPSConnectionPool(host='this-host-does-not-exist-xyz.com', port=443): Max retries exceeded with url: /api (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016E6E2F6710>: Failed to resolve 'this-host-does-not-exist-xyz.com' ([Errno 11001] getaddrinfo failed)"))
+[2026-04-03 17:00:39] ERROR in lookup_product: HTTPError — 404 Not Found for product ID 999
